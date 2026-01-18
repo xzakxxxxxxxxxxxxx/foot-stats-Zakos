@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <h1>🏆 Classement</h1>
+</header>
+
+<!-- SWITCH -->
+<div class="switch">
+    <button id="btn-buteurs" class="active" onclick="showButeurs()">⚽ Buteurs</button>
+    <button id="btn-passeurs" onclick="showPasseurs()">🖐 Passeurs</button>
+</div>
+
+<!-- CLASSEMENT BUTEURS -->
+<div id="buteurs" class="ranking">
+
+    <div class="player-card">
+        <span class="rank">#1</span>
+        <div class="info">
+            <strong>Alexandre Rousseau</strong>
+            <small>9 matchs</small>
+        </div>
+        <span class="stat">7</span>
+    </div>
+
+    <div class="player-card">
+        <span class="rank">#2</span>
+        <div class="info">
+            <strong>Nicolas Lambert</strong>
+            <small>10 matchs</small>
+        </div>
+        <span class="stat">6</span>
+    </div>
+
+</div>
+
+<!-- CLASSEMENT PASSEURS -->
+<div id="passeurs" class="ranking" style="display:none;">
+
+    <div class="player-card">
+        <span class="rank">#1</span>
+        <div class="info">
+            <strong>Julien Moreau</strong>
+            <small>8 matchs</small>
+        </div>
+        <span class="stat">9</span>
+    </div>
+
+    <div class="player-card">
+        <span class="rank">#2</span>
+        <div class="info">
+            <strong>Maxime Petit</strong>
+            <small>10 matchs</small>
+        </div>
+        <span class="stat">7</span>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+
+<!-- NAV BAR -->
+
+
+<nav class="bottom-nav">
+    <a href="index.html" class="active">🏠</a>
+    <a href="classement.html">🏆</a>
+    <a href="matchs.html">⚽</a>
+    <a href="joueurs.html">👤</a>
+</nav>
+
+</body>
+</html>
